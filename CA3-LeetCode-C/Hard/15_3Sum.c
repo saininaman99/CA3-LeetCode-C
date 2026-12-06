@@ -3,11 +3,6 @@ static int compareInts(const void* a, const void* b) {
     int y = *(const int*)b;
     return (x > y) - (x < y);
 }
-
-/**
- * Note: The returned array must be malloced; assume caller calls free().
- * Each triplet contains 3 integers. The caller uses returnColumnSizes.
- */
 int** threeSum(int* nums, int numsSize, int* returnSize, int** returnColumnSizes) {
     int capacity = 16;
     int** result = (int**)malloc(capacity * sizeof(int*));
