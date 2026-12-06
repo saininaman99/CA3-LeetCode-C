@@ -1,7 +1,4 @@
-/**
- * Note: The returned array must be malloced; assume caller calls free().
- * The strings in the returned array must be malloced as well.
- */
+
 char** fizzBuzz(int n, int* returnSize) {
     char** result = (char**)malloc(n * sizeof(char*));
     *returnSize = n;
