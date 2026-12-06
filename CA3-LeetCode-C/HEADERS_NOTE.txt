@@ -1,1 +1,4 @@
-LeetCode supplies the standard C headers in its environment. For local compilation, include the relevant headers at the top of each file (for example stdlib.h, string.h, stdio.h, stdbool.h, ctype.h). These files contain LeetCode function submissions, not standalone programs with main().
+LeetCode supplies the standard C headers in its environment. For local compilation, 
+include the relevant headers at the top of each file (for example stdlib.h, string.h, 
+stdio.h, stdbool.h, ctype.h). These files contain LeetCode function submissions, not 
+standalone programs with main().
