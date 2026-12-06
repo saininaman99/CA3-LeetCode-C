@@ -10,7 +10,3 @@ This public repository contains 16 LeetCode problem solutions implemented in the
 - `Implementation/` – Student details and submission links
 
 Each problem is stored in a separate `.c` file. The solutions use the function signatures expected by LeetCode.
-
-## Notes
-
-Submit the public GitHub repository URL through the designated LMS submission area. Complete `Implementation/README.md` with your own details before submitting.
